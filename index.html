@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#190d18"><title>V!BE — Find Your Sound</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="grain"></div>
+<div class="site-shell">
+  <aside class="sidebar">
+    <div class="stamp">INDEPENDENT SOUND SYSTEM <span>/ EST. 2026</span></div>
+    <a class="brand" href="#home" aria-label="Vibe home"><span>V!</span><span>B</span><span>E</span></a>
+    <nav id="mainNav" aria-label="Main navigation">
+      <button class="nav-link active" data-page="home"><b>01</b><span>HOME<small>the front page</small></span></button>
+      <button class="nav-link" data-page="crates"><b>02</b><span>THE CRATES<small>browse</small></span></button>
+      <button class="nav-link" data-page="five"><b>03</b><span>MY FIVE<small>taste profile</small></span></button>
+      <button class="nav-link" data-page="lyric"><b>04</b><span>LYRIC ATTACK<small>lyric game</small></span></button>
+      <button class="nav-link" data-page="mic"><b>05</b><span>MIC CHECK<small>karaoke corner</small></span></button>
+      <button class="nav-link" data-page="wall"><b>06</b><span>THE WALL<small>scoreboard</small></span></button>
+      <button class="nav-link" data-page="colour"><b>07</b><span>COLOUR LAB<small>theme settings</small></span></button>
+      <button class="nav-link" data-page="about"><b>08</b><span>ABOUT<small>the zine</small></span></button>
+    </nav>
+    <div class="sidebar-note">GOOD MUSIC.<br>QUESTIONABLE VOLUME.</div>
+  </aside>
+  <main class="main-content">
+    <header class="topline"><span>VOL. 01&nbsp; / &nbsp;YOUR PERSONAL MUSIC ZINE</span><div><button class="icon-btn" id="searchJump" title="Search the crates">⌕</button><span class="daily-streak" id="dailyStreakBadge" title="Your daily V!BE visit streak">🔥 <b id="dailyStreakTop">1</b> DAY STREAK</span><span class="heart-count">♥ <b id="likeCount">0</b></span></div></header>
+
+    <section class="page active" id="page-home">
+      <div class="hero">
+        <div class="hero-copy"><div class="eyebrow">A PERSONAL SOUND SYSTEM FOR THE CURIOUS</div><h1>FIND YOUR<br><em>LOSE THE</em><br>ROUTINE.</h1><p>A music corner for the curious, the loud, and the lyrics-you-know-by-heart people.</p><div class="hero-actions"><button class="btn pink" data-go="crates">DIG IN ↗</button><button class="btn lime" data-go="lyric">TAKE THE LYRIC TEST ↗</button></div></div>
+        <div class="record-wrap"><div class="side-a">SIDE A<br>PLAY LOUD</div><div class="record"><div class="record-label">V!BE</div></div><span class="record-caption">DROP THE NEEDLE / FIND YOUR FREQUENCY</span></div>
+      </div>
+      <div class="feature-grid">
+        <button class="feature-card mint" data-go="five"><span>01 / PERSONAL</span><strong>MY FIVE</strong><b class="sticker">✦✦<br>✦</b><small>OPEN ↗</small></button>
+        <button class="feature-card lime" data-go="lyric"><span>02 / CHALLENGE</span><strong>LYRIC ATTACK</strong><small>PLAY ↗</small></button>
+        <button class="feature-card hot" data-go="mic"><span>03 / SING IT</span><strong>MIC CHECK</strong><small>GRAB MIC ↗</small></button>
+        <button class="feature-card pale" data-go="colour"><span>04 / YOUR LOOK</span><strong>COLOUR LAB</strong><small>CUSTOMISE ↗</small></button>
+      </div>
+      <section class="daily-card" aria-label="Daily listening streak">
+        <div class="daily-card-copy"><span class="eyebrow">YOUR DAILY V!BE RITUAL</span><h2><span id="dailyStreakHome">1</span> DAY STREAK <i>🔥</i></h2><p>Come back tomorrow to keep your run alive. Every visit counts.</p><small id="streakMessage">TODAY'S CHECK-IN IS LOCKED IN.</small></div>
+        <div class="week-dots" id="weekDots" aria-label="Last seven days activity"></div>
+      </section>
+      <div class="section-heading"><h2>FRESH FROM THE CRATES</h2><button class="text-link" data-go="crates">VIEW ALL TRACKS ↗</button></div>
+      <div class="album-row" id="homeAlbums"></div>
+    </section>
+
+    <section class="page" id="page-crates">
+      <div class="page-heading"><div><div class="eyebrow">VOL. 01 / DIG THROUGH THE GOOD STUFF</div><h1 class="cutout-title">THE CRATES</h1><p class="subtitle">DIG IN FOR THE GOOD STUFF / ALL THE TRACKS YOU NEED.</p></div><div class="mini-note">SIDE A<br>PLAY LOUD</div></div>
+      <div class="search-row"><input id="crateSearch" type="search" placeholder="Search the crates..." aria-label="Search tracks"><span>⌕</span></div>
+      <div class="filters" id="filters"><button class="filter active" data-filter="All">ALL</button><button class="filter" data-filter="Alt Rock">ALT ROCK</button><button class="filter" data-filter="Indie">INDIE</button><button class="filter" data-filter="OPM Pop">OPM POP</button><button class="filter" data-filter="Classic Pinoy">CLASSIC PINOY</button></div>
+      <div class="crate-layout"><div class="album-grid" id="crateAlbums"></div><aside class="now-feature"><div class="now-cover" id="featureCover"></div><span class="eyebrow">ON THE TURNTABLE</span><h3 id="featureTitle">Raining in Manila</h3><p id="featureArtist">Lola Amour</p><button class="text-link" id="featurePlay">PLAY TRACK ↗</button></aside></div>
+    </section>
+
+    <section class="page" id="page-five">
+      <div class="page-heading"><div><div class="eyebrow">VOL. 01 / YOUR PERSONAL SOUND</div><h1 class="cutout-title">YOUR TOP 5<br><em>TASTE PROFILE</em></h1></div><div class="profile-tag">YOUR VIBE:<strong id="vibeLabel">ALT-OPM NOSTALGIA</strong></div></div>
+      <div class="five-slots" id="fiveSlots"></div>
+      <div class="section-heading"><h2>QUICK PICK FROM THE CRATES</h2><span class="eyebrow">ADD A TRACK TO YOUR FIVE</span></div><div class="quick-picks" id="quickPicks"></div>
+    </section>
+
+    <section class="page" id="page-lyric">
+      <div class="game-top"><span class="pill-outline" id="questionCount">01 / 05</span><span class="score-paper">SCORE: <b id="score">0</b> PTS</span><span class="streak">STREAK x<b id="streak">0</b></span></div>
+      <h1 class="game-title">FILL IN THE BLANK</h1>
+      <div class="lyric-paper"><div class="paper-tape">✦ &nbsp; LYRIC ATTACK &nbsp; ✦</div><p id="lyricPrompt">Kamukha mo si ______, nung tayo ay bata pa</p><small id="lyricCredit">Ang Huling El Bimbo — Eraserheads</small></div>
+      <form id="lyricForm" class="answer-row"><input id="lyricAnswer" autocomplete="off" placeholder="Type your answer here..." aria-label="Your lyric answer"><button class="btn lime" type="submit">SUBMIT ANSWER ↗</button></form>
+      <div class="game-bottom"><span id="gameFeedback">NEED A HINT? <b>→</b></span><button class="hint-btn" id="hintBtn">GET A HINT ✳</button><button class="btn ghost" id="nextQuestion" hidden>NEXT QUESTION ↗</button></div>
+    </section>
+
+    <section class="page" id="page-mic">
+      <div class="eyebrow">05 / MIC CHECK — THE FLOOR IS YOURS</div>
+      <h1 class="cutout-title">GRAB THE MIC.</h1>
+      <p class="subtitle">PICK A TRACK. TEST YOUR LEVELS. OWN YOUR LITTLE STAGE.</p>
+      <div class="mic-streak-strip"><span>🔥 YOUR DAILY STREAK</span><strong><b id="micDailyStreak">1</b> DAYS</strong><small>SHOW UP TOMORROW TO KEEP IT GOING</small></div>
+      <div class="mic-stage mic-stage-pro">
+        <div class="mic-visual">
+          <div class="mic-orbit"><span class="mic-illustration">🎤</span></div>
+          <div class="sound-bars" id="soundBars" aria-label="Microphone level visualizer"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <span class="mic-live-label" id="micLevelLabel">MIC LEVEL / IDLE</span>
+        </div>
+        <div class="mic-info">
+          <span class="eyebrow">NOW ON YOUR STAGE / SOUND CHECK 01</span>
+          <h2 id="karaokeTitle">Choose your opening number.</h2>
+          <p id="karaokeArtist">Your stage. Your rules.</p>
+          <div class="mic-track-chip"><span>YOUR SETLIST PICK</span><strong id="micSelectedTrack">NO TRACK SELECTED</strong></div>
+          <div class="mic-controls"><button class="btn pink" id="startMic">TEST MY MIC ↗</button><button class="btn ghost" id="stopMic" disabled>STOP TEST</button></div>
+          <p class="mic-status" id="micStatus" role="status">MIC STANDBY / PRESS TEST MY MIC TO BEGIN</p>
+          <small class="mic-privacy">Your browser will ask for microphone permission. Audio is analysed live in your browser and is never recorded or uploaded.</small>
+        </div>
+      </div>
+      <div class="mic-lower-grid">
+        <div><div class="section-heading"><h2>PICK YOUR ANTHEM</h2><span class="eyebrow">BUILD YOUR SETLIST</span></div><div class="song-picker" id="karaokeSongs"></div></div>
+        <aside class="warmup-card"><span class="eyebrow">BEFORE YOU GO LOUD</span><h2>THE 30-SECOND WARM-UP</h2><p>Relax your shoulders. Take a slow breath. Hum gently, then test your mic.</p><div class="warmup-count" id="warmupCount">30<span>SEC</span></div><button class="btn lime" id="warmupStart">START WARM-UP ↗</button><p class="warmup-status" id="warmupStatus">READY WHEN YOU ARE.</p></aside>
+      </div>
+    </section>
+
+    <section class="page" id="page-wall">
+      <div class="eyebrow">06 / THE WALL — EVERY LEGEND STARTS SOMEWHERE</div><h1 class="cutout-title">THE WALL.</h1><p class="subtitle">TOP 10 SCOREBOARD / LOCAL LEGENDS ONLY.</p>
+      <div class="wall-layout"><div class="leaderboard" id="leaderboard"></div><div class="your-score"><span class="eyebrow">YOUR CURRENT RUN</span><strong id="wallScore">0 <small>PTS</small></strong><p>Keep playing. Your name belongs up here.</p><button class="btn lime" data-go="lyric">PLAY AGAIN ↗</button></div></div>
+    </section>
+
+    <section class="page" id="page-colour">
+      <div class="eyebrow">07 / COLOUR LAB — MAKE IT YOURS</div><h1 class="cutout-title">SET YOUR<br><em>FREQUENCY.</em></h1><p class="subtitle">PICK A PALETTE. KEEP THE VOLUME UP.</p>
+      <div class="theme-options"><button class="theme-card selected" data-theme="pink"><span class="swatches"><i></i><i></i><i></i></span><strong>AFTER HOURS</strong><small>PLUM / HOT PINK / LIME</small></button><button class="theme-card" data-theme="blue"><span class="swatches"><i></i><i></i><i></i></span><strong>BLUE MONDAY</strong><small>INK / ELECTRIC BLUE / ICE</small></button><button class="theme-card" data-theme="orange"><span class="swatches"><i></i><i></i><i></i></span><strong>LOUD SUNSET</strong><small>COCOA / ORANGE / GOLD</small></button></div>
+      <div class="colour-tip">✳ &nbsp; Your palette is saved in this browser, so your zine keeps its look next time.</div>
+    </section>
+
+    <section class="page" id="page-about"><div class="eyebrow">08 / ABOUT THIS LITTLE CORNER OF THE INTERNET</div><h1 class="cutout-title">INDEPENDENT<br><em>SOUND SYSTEM.</em></h1><div class="about-copy"><p>V!BE is your personal music zine: part record shop, part lyric challenge, part loud little corner for the songs that stay with you.</p><p>Dig through the crates, build your top five, test your memory, and make the whole place feel like yours.</p><strong>FIND YOUR SOUND. LOSE THE ROUTINE.</strong></div><div class="about-stamp">VOL. 01<br>EST. 2026<br>MADE FOR MUSIC PEOPLE</div></section>
+  </main>
+</div>
+<footer class="player"><div class="track-info"><div class="tiny-cover" id="playerCover"></div><div><strong id="playerTitle">NOTHING PLAYING</strong><small id="playerArtist">Choose a track from the crates</small></div></div><div class="player-controls"><button id="prevTrack" title="Previous track">↶</button><button id="playPause" class="play-button" title="Play or pause">▶</button><button id="nextTrack" title="Next track">↷</button><div class="progress"><span id="progressFill"></span></div></div><button class="instrumental" id="instrumental">INSTANT INSTRUMENTAL <i></i></button>
+</footer>
+<script src="app.js"></script>
+</body></html>
